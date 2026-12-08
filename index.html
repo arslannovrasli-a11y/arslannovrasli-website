@@ -10,13 +10,57 @@
 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:24px}.section-heading .note{max-width:440px}.publication{margin-top:36px;padding:30px;border:1px solid var(--line);background:linear-gradient(125deg,#182738,#101925)}.publication h3{font:normal 30px Georgia,serif;margin:0 0 12px}.publication p{color:var(--muted);max-width:850px}.publication .eyebrow{margin-bottom:12px}.media article{transition:transform .2s,border-color .2s}.media article:hover{transform:translateY(-3px);border-color:var(--gold)}@media(max-width:760px){.section-heading{display:block}.publication{padding:22px}}
 .bio-details{margin-top:24px;max-width:900px}.bio-details summary{display:inline-block;cursor:pointer;border:1px solid var(--gold);padding:11px 22px;color:var(--gold);list-style:none}.bio-details summary::-webkit-details-marker{display:none}.bio-details[open] summary{margin-bottom:18px}.bio-full{max-width:900px;line-height:1.85}.bio-details summary:hover{background:var(--gold);color:var(--bg)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.cta-secondary{border-color:#ffffff88;color:#fff}.hero-actions .cta{margin-top:22px}.media{margin-top:28px}.media article{min-height:220px}.media article h3{margin-top:24px}.bio-details summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}@media(max-width:760px){.hero-actions .cta{padding:10px 15px;font-size:13px}}
+
+/* Editorial redesign: restrained typography, open space, no generic boxed dashboard */
+:root{--bg:#090b0e;--surface:#121417;--ink:#f3f0e9;--muted:#a8a9aa;--gold:#d4b58a;--line:#ffffff25}
+body{background:var(--bg);letter-spacing:.005em}
+.wrap{width:min(1260px,88%)}
+header{background:#090b0eea;backdrop-filter:blur(18px);border-color:#ffffff18}
+.nav{min-height:88px}
+.brand{font-size:23px;letter-spacing:.025em}
+.links{gap:27px;text-transform:uppercase;letter-spacing:.12em;font-size:10px}
+.hero{min-height:calc(100svh - 88px);background:#090b0e}
+.hero:after{background:linear-gradient(90deg,#07090bdd 0%,#07090b55 54%,#07090b08 100%)}
+.hero h1{font-size:clamp(66px,9vw,144px);font-weight:400;letter-spacing:-.065em;max-width:820px;margin:22px 0}
+.hero .wrap{padding:110px 0}
+.hero .subtitle{font-size:clamp(23px,3vw,38px);color:#f0e5d6}
+.hero p:not(.eyebrow):not(.subtitle){font-size:15px;letter-spacing:.04em}
+.eyebrow{font-size:11px;letter-spacing:.29em}
+.hero-actions{gap:30px;align-items:center}
+.cta{border:0;border-bottom:1px solid var(--gold);padding:12px 0;text-transform:uppercase;letter-spacing:.15em;font-size:11px}
+.cta-secondary{border-color:#ffffff88}
+.cta:hover{background:transparent;color:#fff;border-color:#fff}
+section{padding:125px 0}
+h2{font-size:clamp(52px,7vw,94px);letter-spacing:-.055em;line-height:1.03;margin:18px 0 48px}
+.editorial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:55px}
+.editorial-grid .tile{background:none;border:0;border-right:1px solid var(--line);padding:44px 34px 58px 0;margin-right:34px;min-height:280px}
+.editorial-grid .tile:last-child{border-right:0;margin-right:0}
+.editorial-grid .tile h3{font-size:clamp(32px,3vw,50px);letter-spacing:-.04em;margin:42px 0 16px}
+.editorial-grid .tile p{font-size:15px;max-width:280px;line-height:1.9}
+.num{font-size:10px;letter-spacing:.23em}
+.publication{background:none;border:0;border-top:1px solid var(--line);padding:50px 0 0;margin-top:36px}
+.publication h3{font-size:clamp(36px,5vw,70px);letter-spacing:-.045em;margin:14px 0 22px}
+.publication p{max-width:720px;line-height:1.85}
+#about{background:#111316}
+#about .intro{font-size:clamp(19px,2.2vw,28px);line-height:1.7;max-width:840px}
+#about .bio-full{font-size:17px;line-height:2}
+.media{gap:0;border-top:1px solid var(--line)}
+.media article{background:transparent;border:0;border-right:1px solid var(--line);padding:42px 34px 45px 0;min-height:240px}
+.media article+article{border-right:0;padding-left:34px}
+.media article:hover{transform:none;border-color:var(--line)}
+.media h3{font-size:clamp(29px,3vw,45px);letter-spacing:-.035em}
+#novres{background:#111316}
+#novres p{max-width:820px;color:var(--muted);line-height:1.9}
+#novres blockquote{font:italic clamp(22px,3vw,38px)/1.6 Georgia,serif;max-width:800px;margin:42px 0}
+#concerts,#contact{min-height:320px}
+@media(max-width:760px){.wrap{width:88%}.nav{min-height:72px}.hero{min-height:78svh}.hero h1{font-size:clamp(56px,13vw,85px)}.hero .wrap{padding:85px 0 60px}section{padding:80px 0}h2{font-size:clamp(44px,10vw,64px);margin-bottom:35px}.editorial-grid{grid-template-columns:1fr}.editorial-grid .tile{margin:0;padding:32px 0;border-right:0;border-bottom:1px solid var(--line);min-height:auto}.editorial-grid .tile:last-child{border-bottom:0}.editorial-grid .tile h3{margin:20px 0 10px}.media article,.media article+article{padding:30px 0;border-right:0;border-bottom:1px solid var(--line)}.hero-actions{gap:22px}.links{font-size:10px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#home" data-t="name">Arslan Növrəsli</a><nav class="links" aria-label="Navigation"><a href="#about" data-t="about">Haqqında</a><a href="#projects" data-t="projects">Yaradıcılıq</a><a href="#novres" data-t="legacy">Növrəs</a><a href="#media" data-t="media">Media</a><a href="#concerts" data-t="concerts">Konsertlər</a><a href="#contact" data-t="contact">Əlaqə</a></nav><div class="langs" aria-label="Language"><button data-lang="az" aria-pressed="true">AZ</button><button data-lang="ru" aria-pressed="false">RU</button><button data-lang="en" aria-pressed="false">EN</button></div></div></header>
 <main>
 <div class="hero" id="home"><img class="hero-photo" src="hero.jpg" alt="" fetchpriority="high" onerror="this.hidden=true"><div class="wrap"><p class="eyebrow" data-t="eyebrow">Muğam · Klassik musiqi · Caz</p><h1 data-t="name">Arslan Növrəsli</h1><p class="subtitle" data-t="subtitle">Novator tarzən</p><p data-t="tagline">Tarın ənənəvi səsindən yeni musiqi ifadələrinə.</p><div class="hero-actions"><a class="cta" href="#projects" data-t="discover">Yaradıcılıqla tanış ol</a><a class="cta cta-secondary" href="#media" data-t="watch">Media və ifalar</a></div></div></div>
-<section id="projects"><div class="wrap"><span class="eyebrow">02</span><h2 data-t="projects">Yaradıcılıq</h2><div class="grid"><article class="tile"><span class="num">01 /</span><h3 data-t="mugham">Muğam</h3><p data-t="mughamDesc">Azərbaycan muğamının ənənəsi, improvizasiya və tar ifaçılığı.</p></article><article class="tile"><span class="num">02 /</span><h3 data-t="classical">Klassik musiqi</h3><p data-t="classicalDesc">Tarın klassik repertuar və simfonik musiqi ilə dialoqu.</p></article><article class="tile"><span class="num">03 /</span><h3 data-t="jazz">Caz</h3><p data-t="jazzDesc">İmprovizasiya, ritm və muğamla cazın sintezi.</p></article></div><article class="publication"><p class="eyebrow" data-t="publicationLabel">Nəşrlər · 2016</p><h3 data-t="publicationTitle">Pyeslər məcmuəsi</h3><p data-t="publicationDesc">Tar və fortepiano üçün işlənmiş səkkiz əsərdən ibarət məcmuə ali və orta ixtisas musiqi məktəblərinin müəllim və tələbələri üçün konsert və imtahan repertuarı kimi nəzərdə tutulub.</p></article></div></section>
+<section id="projects"><div class="wrap"><span class="eyebrow">02</span><h2 data-t="projects">Yaradıcılıq</h2><div class="grid editorial-grid"><article class="tile"><span class="num">THE SOUND / 01</span><h3 data-t="mugham">Muğam</h3><p data-t="mughamDesc">Azərbaycan muğamının ənənəsi, improvizasiya və tar ifaçılığı.</p></article><article class="tile"><span class="num">THE SOUND / 02</span><h3 data-t="classical">Klassik musiqi</h3><p data-t="classicalDesc">Tarın klassik repertuar və simfonik musiqi ilə dialoqu.</p></article><article class="tile"><span class="num">THE SOUND / 03</span><h3 data-t="jazz">Caz</h3><p data-t="jazzDesc">İmprovizasiya, ritm və muğamla cazın sintezi.</p></article></div><article class="publication"><p class="eyebrow" data-t="publicationLabel">Nəşrlər · 2016</p><h3 data-t="publicationTitle">Pyeslər məcmuəsi</h3><p data-t="publicationDesc">Tar və fortepiano üçün işlənmiş səkkiz əsərdən ibarət məcmuə ali və orta ixtisas musiqi məktəblərinin müəllim və tələbələri üçün konsert və imtahan repertuarı kimi nəzərdə tutulub.</p></article></div></section>
 <section id="about"><div class="wrap"><span class="eyebrow">01</span><h2 data-t="about">Haqqında</h2><p class="intro" data-t="bioTeaser">Tar ifaçısı, novator musiqiçi və pedaqoq. Muğam, klassik musiqi və cazı birləşdirən yaradıcılıq yolu.</p><details class="bio-details"><summary data-t="bioOpen">Tam bioqrafiyanı oxu</summary><p class="intro bio-full" data-t="bio" style="white-space:normal">Arslan Növrəsli (24 aprel 1981, Bakı) — azərbaycanlı tar ifaçısı. Bülbül adına Orta İxtisas Musiqi Məktəbində Sərvər İbrahimovdan muğam, Məhərrəm Məmmədovdan not ixtisası üzrə dərs almış, «Muğam-99» və VII Respublika müsabiqəsi daxil olmaqla musiqi müsabiqələrində uğur qazanmışdır. 1999-cu ildə Bakı Musiqi Akademiyasına daxil olmuş, təhsilini Azərbaycan Milli Konservatoriyasında davam etdirərək 2003-cü ildə bakalavr, 2005-ci ildə magistr pilləsini fərqlənmə ilə bitirmişdir. 2004-cü ildən Azərbaycan Milli Konservatoriyasında pedaqoji fəaliyyət göstərmişdir. Arslan Növrəslinin pedaqoji fəaliyyəti Azərbaycan Milli Konservatoriyası və Qarabağ Universiteti ilə bağlıdır. Qarabağ Universitetinin İncəsənət fakültəsində İnstrumental ifaçılıq kafedrasının müdiri vəzifəsi onun peşəkar fəaliyyətində mühüm yer tutur. Tar ifaçılığında harmonik caz standartlarının tətbiqi ilə tanınır; 2007-ci ildə Beynəlxalq Bakı Caz Festivalının laureatı olmuşdur. London, Paris, Cenevrə, İstanbul, Dubay və digər şəhərlərdəki çıxışlarında Azərbaycan tarının ifadə imkanlarını müxtəlif xalqların musiqi ənənələri ilə qovuşdurur, fərqli mədəniyyətlər arasında özünəməxsus musiqi dialoqu yaradır. 2016-cı ildə tar və fortepiano üçün işlədiyi səkkiz əsərdən ibarət «Pyeslər məcmuəsi» nəşr olunub. Məcmuə ali və orta ixtisas musiqi məktəblərinin müəllim və tələbələri üçün konsert və imtahan repertuarı kimi nəzərdə tutulub. XIX əsr Qarabağ şairi Mirzə Ələsgər Növrəsin nəslindəndir.</p></details></div></section>
 <section id="novres" style="scroll-margin-top:8rem"><div class="wrap"><h2 data-t="poet">Mirzə Ələsgər Növrəs</h2><p data-t="life">Arslan Növrəslinin ulu babası Mirzə Ələsgər Növrəs (1836–1912) Şuşada yaşayıb-yaradıb. Xurşidbanu Natəvanın «Məclisi-üns» ədəbi məclisində iştirak edib.</p><h3 data-t="peers">Növrəs və müasirləri</h3><p data-t="verse">Seyid Əzim Şirvani Şamaxıdan Növrəsə mənzum məktub yazıb. Növrəs də dostuna şeirlə cavab verib.</p><blockquote lang="az">“Səlam olsun sənə, ey Kəbeyi-əhli-səfa, Növrəs”<br><cite>Seyid Əzim Şirvani</cite></blockquote><p data-t="anth">Mir Möhsün Nəvvab Növrəsə şeirlər həsr edib və onun qəzəllərindən nümunələri «Təzkireyi-Nəvvab»a daxil edib.</p><a href="https://regionplus.az/az/articles/view/7307" data-t="ref">Mənzum məktub haqqında</a></div></section>
 <section id="media"><div class="wrap"><span class="eyebrow">03</span><h2 data-t="media">Media</h2><p class="note" data-t="mediaLead">Səhnə çıxışları, video və foto arxivi — bütün materiallar burada toplanacaq.</p><div class="media"><article><span class="num">01 /</span><h3 data-t="videos">Video və musiqi</h3><p class="note" data-t="videosSoon">İfaların video və audio yazıları burada yerləşdiriləcək.</p></article><article><span class="num">02 /</span><h3 data-t="photos">Fotoqalereya</h3><p class="note" data-t="photosSoon">Səhnə fotoları burada yerləşdiriləcək.</p></article></div></div></section>
