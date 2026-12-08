@@ -54,6 +54,34 @@ h2{font-size:clamp(52px,7vw,94px);letter-spacing:-.055em;line-height:1.03;margin
 #novres blockquote{font:italic clamp(22px,3vw,38px)/1.6 Georgia,serif;max-width:800px;margin:42px 0}
 #concerts,#contact{min-height:320px}
 @media(max-width:760px){.wrap{width:88%}.nav{min-height:72px}.hero{min-height:78svh}.hero h1{font-size:clamp(56px,13vw,85px)}.hero .wrap{padding:85px 0 60px}section{padding:80px 0}h2{font-size:clamp(44px,10vw,64px);margin-bottom:35px}.editorial-grid{grid-template-columns:1fr}.editorial-grid .tile{margin:0;padding:32px 0;border-right:0;border-bottom:1px solid var(--line);min-height:auto}.editorial-grid .tile:last-child{border-bottom:0}.editorial-grid .tile h3{margin:20px 0 10px}.media article,.media article+article{padding:30px 0;border-right:0;border-bottom:1px solid var(--line)}.hero-actions{gap:22px}.links{font-size:10px}}
+
+/* Concert-artist visual refinement — December 2026 */
+:root{--bg:#08090b;--surface:#101114;--muted:#b5b2ad;--gold:#c9ab80}
+body{font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+header{background:rgba(8,9,11,.88)}
+.nav{min-height:76px}
+.brand{font-family:Georgia,serif;font-size:clamp(18px,1.8vw,25px)}
+.links a{position:relative;padding:10px 0}
+.links a:after{content:"";position:absolute;bottom:5px;left:0;width:0;height:1px;background:var(--gold);transition:width .25s}
+.links a:hover:after,.links a:focus-visible:after{width:100%}
+.hero{min-height:calc(100svh - 76px)}
+.hero h1{font-size:clamp(64px,9vw,140px);text-wrap:balance}
+.hero .eyebrow{letter-spacing:.32em}
+.hero-actions a{transition:color .2s,border-color .2s}
+section{padding-block:clamp(85px,11vw,160px)}
+section h2{max-width:1000px;text-wrap:balance}
+#projects .editorial-grid{margin-top:65px}
+#projects .tile{transition:padding-left .25s ease}
+#projects .tile:hover{padding-left:12px}
+#projects .tile h3{font-size:clamp(36px,3.8vw,58px)}
+.publication{margin-top:70px;max-width:1000px}
+#about{background:#101114}
+#about .bio-details{margin-top:40px}
+.bio-details summary{border:0;border-bottom:1px solid var(--gold);padding:12px 0;text-transform:uppercase;font-size:12px;letter-spacing:.15em}
+#media .media article{min-height:260px}
+#concerts,#contact{min-height:380px}
+footer{padding:45px 0}
+@media(max-width:760px){.nav{min-height:70px}.hero{min-height:calc(88svh - 70px)}.hero h1{font-size:clamp(54px,13vw,82px)}.hero .wrap{padding:90px 0 55px}.hero .eyebrow{font-size:10px}.hero-actions{gap:12px}.hero-actions .cta{font-size:10px;letter-spacing:.08em}section{padding-block:76px}#projects .editorial-grid{margin-top:35px}#projects .tile:hover{padding-left:0}.publication{margin-top:48px}.links{gap:18px}}
 </style>
 </head>
 <body>
